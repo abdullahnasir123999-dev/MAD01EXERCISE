@@ -41,4 +41,4 @@ Replace this picture with your own. Run `dart test` and `dart run`, take a scree
 
 ## AI note
 
-I asked AI to explain the SavingsAccount constructor, initializer lists and how super.withdraw works
+I asked AI to explain this assigment
